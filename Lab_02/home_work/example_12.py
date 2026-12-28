@@ -1,0 +1,4 @@
+# Nested loops
+for row in range(1, 3):
+    for seat in range(1, 4):
+        print("Row:", row, "Seat:", seat)
